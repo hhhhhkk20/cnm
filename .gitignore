@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+
+outputs/
+wandb/
+sft_output/
+sft_nohup.log
+DoctorLLM-7B-SFT-1000-thinking/
+ragen.egg-info/
